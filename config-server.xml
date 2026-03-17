@@ -1,0 +1,2 @@
+server.servlet.context-path=/config
+spring.cloud.config.server.git.uri=<github_repo_link>
